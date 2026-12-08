@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebudayaan Indonesia — Indonesian Tourism</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ID</span>
+        <span>Indonesian Tourism</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html">Beranda</a>
+        <a href="budaya.html" class="active">Kebudayaan</a>
+        <a href="wisata.html">Tempat Wisata</a>
+        <a href="hotel.html">Hotel Favorit</a>
+        <a href="transaksi.html" class="nav-cta">Pesan &amp; Transaksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Kebudayaan &amp; Keistimewaan Etnik Indonesia</h1>
+        <p>
+          Menelusuri kekayaan tarian tradisional, upacara adat sakral, dan tradisi warisan leluhur
+          yang menjadi daya tarik utama pariwisata budaya Nusantara.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Semua Budaya</button>
+          <button class="filter-btn" data-filter="tarian">Tarian Tradisional</button>
+          <button class="filter-btn" data-filter="upacara">Upacara Adat</button>
+          <button class="filter-btn" data-filter="tradisi">Tradisi &amp; Seni</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" data-category="tarian">
+            <div class="card-banner banner-rose">
+              <img class="card-image" src="images/kecak.jpg" alt="Pertunjukan Tari Kecak di Bali" loading="lazy" />
+              <span class="card-badge">Tarian Tradisional</span>
+              <h3>Tari Kecak</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Tarian kolosal khas Bali yang dimainkan puluhan penari pria melingkar sambil menyerukan
+                irama "cak-cak-cak" tanpa alat musik, mengisahkan epik Ramayana saat senja di Uluwatu.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Asal Daerah</span><span class="meta-value">Bali</span></li>
+                <li><span class="meta-label">Keunikan</span><span class="meta-value">Paduan suara vokal &amp; api sakral</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" data-category="tarian">
+            <div class="card-banner banner-emerald">
+              <img class="card-image" src="images/saman.jpg" alt="Para penari Saman dari Aceh" loading="lazy" />
+              <span class="card-badge">Tarian Tradisional</span>
+              <h3>Tari Saman</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Tarian suku Gayo dari Aceh yang diakui UNESCO. Mengandalkan kekompakan gerakan tangan,
+                tepukan dada, dan syair religius dalam tempo yang semakin cepat.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Asal Daerah</span><span class="meta-value">Aceh (Gayo Lues)</span></li>
+                <li><span class="meta-label">Pengakuan</span><span class="meta-value">Warisan Budaya UNESCO</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" data-category="tarian">
+            <div class="card-banner banner-amber">
+              <img class="card-image" src="images/reog.jpg" alt="Pertunjukan Reog Ponorogo dengan topeng Singa Barong" loading="lazy" />
+              <span class="card-badge">Tarian Tradisional</span>
+              <h3>Tari Reog Ponorogo</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Pertunjukan seni rakyat Jawa Timur dengan topeng Singa Barong raksasa berhias bulu merak
+                seberat puluhan kilogram yang diangkat menggunakan kekuatan gigi penari.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Asal Daerah</span><span class="meta-value">Ponorogo, Jawa Timur</span></li>
+                <li><span class="meta-label">Ciri Khas</span><span class="meta-value">Dadak Merak &amp; Warok</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" data-category="upacara">
+            <div class="card-banner banner-indigo">
+              <img class="card-image" src="images/ngaben.jpg" alt="Prosesi upacara Ngaben di Bali" loading="lazy" />
+              <span class="card-badge">Upacara Adat</span>
+              <h3>Upacara Ngaben</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Ritual kremasi umat Hindu Bali sebagai bentuk penghormatan terakhir dan penyucian roh
+                leluhur menuju alam keabadian dengan arak-arakan Bade yang megah.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Asal Daerah</span><span class="meta-value">Bali</span></li>
+                <li><span class="meta-label">Makna</span><span class="meta-value">Pelepasan &amp; penyucian jiwa</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" data-category="upacara">
+            <div class="card-banner banner-teal">
+              <img class="card-image" src="images/kasada.jpg" alt="Ritual Yadnya Kasada masyarakat Tengger di Bromo" loading="lazy" />
+              <span class="card-badge">Upacara Adat</span>
+              <h3>Yadnya Kasada</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Upacara syukur masyarakat Suku Tengger di Gunung Bromo dengan melarung hasil bumi dan
+                sesaji ke kawah Bromo setiap bulan Kasada dalam penanggalan Tengger.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Asal Daerah</span><span class="meta-value">Tengger, Jawa Timur</span></li>
+                <li><span class="meta-label">Lokasi</span><span class="meta-value">Kawah Gunung Bromo</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" data-category="upacara">
+            <div class="card-banner banner-ocean">
+              <img class="card-image" src="images/rambu-solo.jpg" alt="Upacara adat Rambu Solo di Tana Toraja" loading="lazy" />
+              <span class="card-badge">Upacara Adat</span>
+              <h3>Rambu Solo'</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Upacara pemakaman adat masyarakat Tana Toraja yang berlangsung meriah selama beberapa hari
+                sebagai penghormatan tertinggi bagi mendiang sebelum ditempatkan di tebing batu.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Asal Daerah</span><span class="meta-value">Tana Toraja, Sulawesi Selatan</span></li>
+                <li><span class="meta-label">Keistimewaan</span><span class="meta-value">Prosesi kerbau belang &amp; Tongkonan</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" data-category="tradisi">
+            <div class="card-banner banner-amber">
+              <img class="card-image" src="images/batik.jpg" alt="Pengrajin membatik menggunakan canting" loading="lazy" />
+              <span class="card-badge">Tradisi &amp; Seni</span>
+              <h3>Seni Membatik Nusantara</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Teknik pewarnaan kain menggunakan malam (lilin) dan canting yang menghasilkan motif filosofis
+                seperti Parang, Mega Mendung, dan Kawung. Diakui UNESCO sejak 2009.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Pusat Seni</span><span class="meta-value">Solo, Yogyakarta, Pekalongan, Cirebon</span></li>
+                <li><span class="meta-label">Status</span><span class="meta-value">Masterpiece UNESCO</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" data-category="tradisi">
+            <div class="card-banner banner-rose">
+              <img class="card-image" src="images/fahombo.jpg" alt="Pemuda Nias melompati susunan batu dalam tradisi Fahombo" loading="lazy" />
+              <span class="card-badge">Tradisi &amp; Seni</span>
+              <h3>Lompat Batu (Fahombo)</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Tradisi pendewasaan pemuda Suku Nias dengan melompati susunan batu setinggi dua meter
+                tanpa menyentuhnya sebagai bukti ketangkasan dan kesiapan membela desa.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Asal Daerah</span><span class="meta-value">Pulau Nias, Sumatera Utara</span></li>
+                <li><span class="meta-label">Desa Ikonik</span><span class="meta-value">Desa Bawomataluo</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" data-category="tradisi">
+            <div class="card-banner banner-emerald">
+              <img class="card-image" src="images/wayang.jpg" alt="Pertunjukan wayang kulit diiringi gamelan" loading="lazy" />
+              <span class="card-badge">Tradisi &amp; Seni</span>
+              <h3>Wayang Kulit &amp; Gamelan</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Pertunjukan teater bayangan semalam suntuk yang dipimpin oleh seorang Dalang,
+                diiringi orkestra Gamelan Jawa yang sarat nilai moral dan filosofi kehidupan.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Asal Daerah</span><span class="meta-value">Jawa &amp; Bali</span></li>
+                <li><span class="meta-label">Pengakuan</span><span class="meta-value">Warisan Budaya Takbenda UNESCO</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Indonesian Tourism</h4>
+          <p>Menghadirkan pesona budaya, destinasi alam, dan akomodasi terbaik di seluruh Indonesia.</p>
+        </div>
+        <div>
+          <h4>Navigasi Halaman</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="budaya.html">Kebudayaan Indonesia</a></li>
+            <li><a href="wisata.html">Tempat Wisata Terbaik</a></li>
+            <li><a href="hotel.html">Hotel Favorit</a></li>
+            <li><a href="transaksi.html">Transaksi Wisatawan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak Informasi</h4>
+          <ul>
+            <li>Email: info@indonesiantourism.id</li>
+            <li>Telepon: +62 21 5550 1945</li>
+            <li>Jakarta Pusat, Indonesia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Indonesian Tourism. Hak Cipta Dilindungi.</span>
+        <span>Studi Kasus Pemrograman Web 1</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

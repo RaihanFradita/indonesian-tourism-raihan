@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tempat Wisata Terbaik — Indonesian Tourism</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ID</span>
+        <span>Indonesian Tourism</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html">Beranda</a>
+        <a href="budaya.html">Kebudayaan</a>
+        <a href="wisata.html" class="active">Tempat Wisata</a>
+        <a href="hotel.html">Hotel Favorit</a>
+        <a href="transaksi.html" class="nav-cta">Pesan &amp; Transaksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Tempat Wisata Terbaik di Indonesia</h1>
+        <p>
+          Daftar destinasi unggulan dari barat hingga timur Indonesia dengan informasi lokasi,
+          daya tarik utama, dan estimasi biaya paket kunjungan.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Semua Destinasi</button>
+          <button class="filter-btn" data-filter="jawa-bali">Jawa &amp; Bali</button>
+          <button class="filter-btn" data-filter="sumatera">Sumatera</button>
+          <button class="filter-btn" data-filter="timur">Indonesia Timur</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" data-category="jawa-bali">
+            <div class="card-banner banner-ocean">
+              <img class="card-image" src="images/bali.jpg" alt="Sawah terasering di Bali" loading="lazy" />
+              <span class="card-badge">Bali • Pantai &amp; Budaya</span>
+              <h3>Pulau Dewata Bali (Uluwatu &amp; Ubud)</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Perpaduan pantai eksotis, pura di atas tebing Uluwatu, sawah terasering Tegalalang,
+                dan pusat seni tradisional di Ubud.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Provinsi</span><span class="meta-value">Bali</span></li>
+                <li><span class="meta-label">Waktu Terbaik</span><span class="meta-value">April – Oktober</span></li>
+              </ul>
+              <div class="card-footer">
+                <span class="price-tag">Rp 1.200.000 <small>/ paket</small></span>
+                <a href="transaksi.html?wisata=bali" class="btn btn-green">Pesan Wisata</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="jawa-bali">
+            <div class="card-banner banner-amber">
+              <img class="card-image" src="images/borobudur.jpg" alt="Candi Borobudur saat pagi" loading="lazy" />
+              <span class="card-badge">Jawa Tengah • Sejarah UNESCO</span>
+              <h3>Candi Borobudur</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Candi Buddha terbesar di dunia yang dibangun pada abad ke-8 oleh Dinasti Syailendra,
+                terkenal dengan panorama matahari terbit dari puncak stupa.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Lokasi</span><span class="meta-value">Magelang, Jawa Tengah</span></li>
+                <li><span class="meta-label">Status</span><span class="meta-value">Situs Warisan Dunia UNESCO</span></li>
+              </ul>
+              <div class="card-footer">
+                <span class="price-tag">Rp 750.000 <small>/ paket</small></span>
+                <a href="transaksi.html?wisata=borobudur" class="btn btn-green">Pesan Wisata</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="jawa-bali">
+            <div class="card-banner banner-rose">
+              <img class="card-image" src="images/bromo.jpg" alt="Gunung Bromo saat matahari terbit" loading="lazy" />
+              <span class="card-badge">Jawa Timur • Pegunungan</span>
+              <h3>Taman Nasional Bromo Tengger Semeru</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Menyaksikan matahari terbit keemasan dari Penanjakan, hamparan lautan pasir berbisik,
+                Bukit Teletubbies, dan kawah aktif Gunung Bromo.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Lokasi</span><span class="meta-value">Probolinggo &amp; Malang, Jatim</span></li>
+                <li><span class="meta-label">Aktivitas</span><span class="meta-value">Jeep 4x4 &amp; Trekking Kawah</span></li>
+              </ul>
+              <div class="card-footer">
+                <span class="price-tag">Rp 950.000 <small>/ paket</small></span>
+                <a href="transaksi.html?wisata=bromo" class="btn btn-green">Pesan Wisata</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="timur">
+            <div class="card-banner banner-teal">
+              <img class="card-image" src="images/raja-ampat.jpg" alt="Pulau karst Raja Ampat dari udara" loading="lazy" />
+              <span class="card-badge">Papua Barat Daya • Bahari</span>
+              <h3>Kepulauan Raja Ampat</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Surga bawah laut dengan keanekaragaman hayati karang tertinggi di dunia serta gugusan
+                pulau karst ikonik di Wayag dan Piaynemo.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Provinsi</span><span class="meta-value">Papua Barat Daya</span></li>
+                <li><span class="meta-label">Aktivitas</span><span class="meta-value">Diving, Snorkeling, Island Hopping</span></li>
+              </ul>
+              <div class="card-footer">
+                <span class="price-tag">Rp 3.500.000 <small>/ paket</small></span>
+                <a href="transaksi.html?wisata=raja-ampat" class="btn btn-green">Pesan Wisata</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="timur">
+            <div class="card-banner banner-emerald">
+              <img class="card-image" src="images/komodo.jpg" alt="Pulau Komodo dan teluk biru" loading="lazy" />
+              <span class="card-badge">NTT • Satwa Langka</span>
+              <h3>Taman Nasional Komodo &amp; Labuan Bajo</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Habitat asli kadal purba Komodo, lengkap dengan Pulau Padar yang ikonik,
+                Pink Beach yang langka, dan pelayaran kapal phinisi.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Provinsi</span><span class="meta-value">Nusa Tenggara Timur</span></li>
+                <li><span class="meta-label">Daya Tarik</span><span class="meta-value">Komodo, Pulau Padar, Pink Beach</span></li>
+              </ul>
+              <div class="card-footer">
+                <span class="price-tag">Rp 2.400.000 <small>/ paket</small></span>
+                <a href="transaksi.html?wisata=komodo" class="btn btn-green">Pesan Wisata</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="sumatera">
+            <div class="card-banner banner-indigo">
+              <img class="card-image" src="images/toba.jpg" alt="Perbukitan hijau di tepi Danau Toba" loading="lazy" />
+              <span class="card-badge">Sumatera Utara • Geopark</span>
+              <h3>Danau Toba &amp; Pulau Samosir</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Danau vulkanik terbesar di dunia dengan Pulau Samosir di tengahnya, dikelilingi
+                perbukitan hijau dan desa adat Batak Toba yang bersejarah.
+              </p>
+              <ul class="meta-list">
+                <li><span class="meta-label">Provinsi</span><span class="meta-value">Sumatera Utara</span></li>
+                <li><span class="meta-label">Status</span><span class="meta-value">UNESCO Global Geopark</span></li>
+              </ul>
+              <div class="card-footer">
+                <span class="price-tag">Rp 1.100.000 <small>/ paket</small></span>
+                <a href="transaksi.html?wisata=toba" class="btn btn-green">Pesan Wisata</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Indonesian Tourism</h4>
+          <p>Menghadirkan pesona budaya, destinasi alam, dan akomodasi terbaik di seluruh Indonesia.</p>
+        </div>
+        <div>
+          <h4>Navigasi Halaman</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="budaya.html">Kebudayaan Indonesia</a></li>
+            <li><a href="wisata.html">Tempat Wisata Terbaik</a></li>
+            <li><a href="hotel.html">Hotel Favorit</a></li>
+            <li><a href="transaksi.html">Transaksi Wisatawan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak Informasi</h4>
+          <ul>
+            <li>Email: info@indonesiantourism.id</li>
+            <li>Telepon: +62 21 5550 1945</li>
+            <li>Jakarta Pusat, Indonesia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Indonesian Tourism. Hak Cipta Dilindungi.</span>
+        <span>Studi Kasus Pemrograman Web 1</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transaksi Wisatawan — Indonesian Tourism</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ID</span>
+        <span>Indonesian Tourism</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+      <nav id="navLinks" class="nav-links">
+        <a href="index.html">Beranda</a>
+        <a href="budaya.html">Kebudayaan</a>
+        <a href="wisata.html">Tempat Wisata</a>
+        <a href="hotel.html">Hotel Favorit</a>
+        <a href="transaksi.html" class="nav-cta active">Pesan &amp; Transaksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header transaction-header no-print">
+      <img class="page-header-image" src="images/komodo.jpg" alt="Pulau-pulau hijau dan laut biru di Taman Nasional Komodo" />
+      <div class="container">
+        <h1>Transaksi &amp; Reservasi Kunjungan Wisata</h1>
+        <p>
+          Lengkapi formulir di bawah ini untuk memesan paket wisata dan akomodasi hotel di Indonesia.
+          Total biaya dihitung otomatis menggunakan fungsi JavaScript.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-layout">
+        <div class="panel no-print">
+          <h2>Formulir Pemesanan Wisatawan</h2>
+          <div id="formAlert" class="alert" style="display:none;"></div>
+
+          <form id="transactionForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nama">Nama Lengkap *</label>
+                <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required />
+              </div>
+
+              <div class="form-group">
+                <label for="kewarganegaraan">Asal Negara</label>
+                <input type="text" id="kewarganegaraan" placeholder="Contoh: Indonesia / Jepang" value="Indonesia" />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Alamat Email *</label>
+                <input type="email" id="email" placeholder="nama@email.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="telepon">Nomor Telepon / WhatsApp *</label>
+                <input type="tel" id="telepon" placeholder="+62 812-3456-7890" required />
+              </div>
+
+              <div class="form-group full">
+                <label for="wisata">Pilih Paket Tempat Wisata *</label>
+                <select id="wisata">
+                  <option value="bali">Pulau Dewata Bali (Uluwatu &amp; Ubud) — Rp 1.200.000 / orang</option>
+                  <option value="borobudur">Candi Borobudur, Magelang — Rp 750.000 / orang</option>
+                  <option value="bromo">Taman Nasional Bromo Tengger — Rp 950.000 / orang</option>
+                  <option value="raja-ampat">Kepulauan Raja Ampat, Papua — Rp 3.500.000 / orang</option>
+                  <option value="komodo">Taman Nasional Komodo, NTT — Rp 2.400.000 / orang</option>
+                  <option value="toba">Danau Toba &amp; Pulau Samosir — Rp 1.100.000 / orang</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="hotel">Pilih Hotel Favorit</label>
+                <select id="hotel">
+                  <option value="tanpa-hotel">Tanpa Pemesanan Hotel — Rp 0</option>
+                  <option value="padma-ubud">Padma Resort Ubud (Bali) — Rp 2.850.000 / malam</option>
+                  <option value="plataran-borobudur">Plataran Heritage Borobudur (Magelang) — Rp 1.950.000 / malam</option>
+                  <option value="jiwa-jawa-bromo">Jiwa Jawa Resort Bromo (Probolinggo) — Rp 1.450.000 / malam</option>
+                  <option value="ayana-komodo">AYANA Komodo Waecicu Beach (Labuan Bajo) — Rp 3.400.000 / malam</option>
+                  <option value="marianna-toba">Marianna Resort &amp; Convention (Danau Toba) — Rp 1.350.000 / malam</option>
+                  <option value="meridian-raja-ampat">Meridian Adventure Dive Resort (Raja Ampat) — Rp 2.200.000 / malam</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="jumlahWisatawan">Jumlah Wisatawan (Orang)</label>
+                <input type="number" id="jumlahWisatawan" min="1" max="50" value="2" />
+              </div>
+
+              <div class="form-group">
+                <label for="jumlahMalam">Durasi Kunjungan (Malam)</label>
+                <input type="number" id="jumlahMalam" min="1" max="30" value="2" />
+              </div>
+
+              <div class="form-group">
+                <label for="tanggal">Tanggal Kedatangan *</label>
+                <input type="date" id="tanggal" required />
+              </div>
+
+              <div class="form-group">
+                <label for="metodePembayaran">Metode Pembayaran</label>
+                <select id="metodePembayaran">
+                  <option value="Transfer Bank (Virtual Account)">Transfer Bank (Virtual Account)</option>
+                  <option value="QRIS">QRIS</option>
+                  <option value="Kartu Kredit / Debit (Visa/Mastercard)">Kartu Kredit / Debit (Visa/Mastercard)</option>
+                  <option value="Dompet Digital (GoPay / OVO / DANA)">Dompet Digital (GoPay / OVO / DANA)</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;">
+                  <input type="checkbox" id="pemandu" style="width:18px;height:18px;" />
+                  <span>Tambahkan Pemandu Wisata Lokal Bersertifikat (+Rp 350.000 / hari)</span>
+                </label>
+              </div>
+
+              <div class="form-group full">
+                <label for="catatan">Catatan Tambahan (Opsional)</label>
+                <textarea id="catatan" rows="2" placeholder="Permintaan khusus, kebutuhan aksesibilitas, atau jadwal penjemputan..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              Proses &amp; Konfirmasi Transaksi
+            </button>
+          </form>
+        </div>
+
+        <div>
+          <div class="panel no-print">
+            <h3>Ringkasan Estimasi Biaya</h3>
+            <p style="font-size:0.85rem;color:#64748b;margin-bottom:12px;">
+              Diskon rombongan 10% otomatis berlaku untuk pemesanan minimal 5 wisatawan.
+            </p>
+            <div class="summary-row"><span>Paket Wisata</span><strong id="sumWisata">Rp 0</strong></div>
+            <div class="summary-row"><span>Akomodasi Hotel</span><strong id="sumHotel">Rp 0</strong></div>
+            <div class="summary-row"><span>Pemandu Wisata</span><strong id="sumPemandu">Rp 0</strong></div>
+            <div class="summary-row"><span>Diskon Rombongan (10%)</span><strong id="sumDiskon">-Rp 0</strong></div>
+            <div class="summary-row"><span>PPN (11%)</span><strong id="sumPajak">Rp 0</strong></div>
+            <div class="summary-row total"><span>Total Pembayaran</span><span id="sumTotal">Rp 0</span></div>
+          </div>
+
+          <div id="receiptContainer"></div>
+
+          <div class="panel no-print" style="margin-top:24px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h3 style="margin-bottom:0;">Riwayat Transaksi</h3>
+              <button type="button" id="clearHistoryBtn" class="btn btn-outline" style="padding:6px 12px;font-size:0.82rem;">Hapus</button>
+            </div>
+            <div id="historyList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Indonesian Tourism</h4>
+          <p>Menghadirkan pesona budaya, destinasi alam, dan akomodasi terbaik di seluruh Indonesia.</p>
+        </div>
+        <div>
+          <h4>Navigasi Halaman</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="budaya.html">Kebudayaan Indonesia</a></li>
+            <li><a href="wisata.html">Tempat Wisata Terbaik</a></li>
+            <li><a href="hotel.html">Hotel Favorit</a></li>
+            <li><a href="transaksi.html">Transaksi Wisatawan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak Informasi</h4>
+          <ul>
+            <li>Email: info@indonesiantourism.id</li>
+            <li>Telepon: +62 21 5550 1945</li>
+            <li>Jakarta Pusat, Indonesia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Indonesian Tourism. Hak Cipta Dilindungi.</span>
+        <span>Studi Kasus Pemrograman Web 1</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/transaksi.js"></script>
+</body>
+</html>
